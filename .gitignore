@@ -1,0 +1,6 @@
+# built by the build script
+*.exe
+__pycache__/
+
+# personal notes, if a test data folder is used
+glass-notes.json
