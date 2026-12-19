@@ -1,10 +1,28 @@
-# Glass Notes
+<div align="center">
 
 <img src="assets/logo.png" width="96" alt="Glass Notes logo">
 
-Sticky notes and daily goals with a live frosted-glass look. 
+# Glass Notes
 
-- **Size:** one ~240 KB `GlassNotes.exe`. There's nothing to install, because it uses the .NET Framework that comes with Windows.
+**Sticky notes and daily goals on live frosted glass.**
+
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
+![C#](https://img.shields.io/badge/C%23-.NET%20Framework%204-7C3AED)
+![Size](https://img.shields.io/badge/app%20size-240%20KB-22C55E)
+![No dependencies](https://img.shields.io/badge/installs-none-F59E0B)
+
+[Get started](#get-started) · [Features](#features) · [Shortcuts](#shortcuts)
+
+<img src="docs/hero.png" width="860" alt="Glass Notes window">
+
+</div>
+
+Write notes, pop any of them onto your desktop as a floating sticky, and keep daily habits with streaks. Everything saves by itself.
+
+| Habits and goals | Desktop stickies |
+|:---:|:---:|
+| <img src="docs/goals.png" alt="Habits and goals"> | <img src="docs/stickies.png" alt="Desktop stickies"> |
+
 - **Light:** about 9 MB of memory and under 1% CPU with stickies on the desktop. While the main window is open it uses more (roughly 100 MB). The memory is released when you close the window to the tray.
 - **Your notes:** stored in `%APPDATA%\Glass Notes\glass-notes.json`, the same file the older Electron version used, so existing notes carry over.
 
@@ -51,6 +69,18 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1      # build GlassNotes.exe
 | `src/Hub.cs` | main window, tray icon, shortcuts |
 | `src/Sticky.cs` | desktop sticky notes |
 
+## More small Windows apps
+
+- [Linguix](https://github.com/MohAsef-Qayumi/linguix): translator and English-learning helper
+- [Quick Finder](https://github.com/MohAsef-Qayumi/quick-finder): Spotlight-style search
+- [Pulse](https://github.com/MohAsef-Qayumi/pulse): system monitor
+
 ---
 
-Designed & developed by Mohammad Asef
+<div align="center">
+
+Designed & developed by **[Mohammad Asef](https://github.com/MohAsef-Qayumi)**
+
+<sub>Screenshots use sample content.</sub>
+
+</div>
