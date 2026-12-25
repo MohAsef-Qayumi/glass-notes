@@ -10,6 +10,7 @@
 ![C#](https://img.shields.io/badge/C%23-.NET%20Framework%204-7C3AED)
 ![Size](https://img.shields.io/badge/app%20size-240%20KB-22C55E)
 ![No dependencies](https://img.shields.io/badge/installs-none-F59E0B)
+[![MIT license](https://img.shields.io/badge/license-MIT-2563EB)](LICENSE)
 
 [Get started](#get-started) · [Features](#features) · [Shortcuts](#shortcuts)
 
@@ -68,6 +69,16 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1      # build GlassNotes.exe
 | `src/Ui.cs` | colours, icons, buttons and shared styles |
 | `src/Hub.cs` | main window, tray icon, shortcuts |
 | `src/Sticky.cs` | desktop sticky notes |
+
+## Privacy
+
+Glass Notes makes no network connections. Your notes stay in a plain JSON file on your PC.
+
+## Contributing and license
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to build, report a bug or send a change. Published builds are on the [Releases](https://github.com/MohAsef-Qayumi/glass-notes/releases) page.
+
+[MIT](LICENSE)
 
 ## More small Windows apps
 
